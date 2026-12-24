@@ -31,12 +31,12 @@ The objective is to demonstrate how clinical data can be transformed into meanin
 3. How accurately can patient mortality outcomes be classified?
 4. How does the classification threshold influence patient risk identification?
 
-## Project Impact
+### Project Impact
 
-- **Healthcare Decision Support:** Demonstrated how clinical data can be transformed into meaningful insights for patient risk assessment.
-- **Statistical Insights:** Applied hypothesis testing to identify clinical variables significantly associated with mortality.
+- **Healthcare Decision Support:** Demonstrated how clinical data can be transformed into meaningful insights used for health assessments.
+- **Statistical Insights:** Tested clinical hypothesis to determine how strongly the variables are associated with mortality.
 - **Predictive Analytics:** Evaluated logistic regression performance and the impact of classification thresholds.
-- **Business Intelligence:** Consolidated clinical findings and patient outcomes into an accessible Power BI dashboard.
+- **Business Intelligence:** Consolidated clinical findings and patient outcomes into an interactive Power BI dashboard.
 
 ---
 
@@ -45,8 +45,8 @@ The objective is to demonstrate how clinical data can be transformed into meanin
 - **Data Preparation:** Importing, organizing, and structuring clinical datasets.
 - **Dashboard Development:** Creating interactive dashboards with KPI cards and multiple visualizations.
 - **Data Visualization:** Using bar charts, comparative visuals, and statistical results to communicate clinical findings.
-- **DAX:** Creating calculated columns, measures, and mortality-related KPIs.
-- **Analytical Reporting:** Translating statistical findings and predictive model results into accessible business insights.
+- **DAX:** Creating calculated columns, measures, and mortality-related KPI cards.
+- **Analytical Reporting:** Translating statistical findings and predictive model results.
 - **Dashboard Design:** Applying consistent formatting, color schemes, and visual hierarchies to improve readability.
 
 ---
@@ -83,7 +83,7 @@ The objective is to demonstrate how clinical data can be transformed into meanin
 
 ## 5. Dataset Overview
 
-The dataset contains **299 patient records and 14 variables** related to heart failure, clinical measurements, and patient outcomes.
+The dataset contains **299 patient records, 14 variables** related to heart failure, clinical measurements, and patient outcomes. 11 predictors were used to predict patient mortality. 
 
 **Research Source:** Chicco, D., & Jurman, G. (2020).
 
@@ -177,7 +177,7 @@ Explores the relationship between mortality, smoking status, anemia, and patient
 
 ### 8.4 Predictive Model Analysis
 
-Presents logistic regression performance, statistically significant predictors, model calibration, and confusion matrix comparisons across classification thresholds.
+Presents logistic regression performance, statistically significant predictors, and confusion matrix comparisons across classification thresholds.
 
 ![Predictive Analysis](images/04-predictive-analysis.png)
 
@@ -185,7 +185,7 @@ Presents logistic regression performance, statistically significant predictors, 
 
 ### Classification Threshold Comparison
 
-The classification threshold was lowered from 0.50 to 0.30 to evaluate its effect on mortality identification.
+The classification threshold was lowered from 0.50 to 0.30 to evaluate its effect on mortality identification. The original recall was high in false negatives meaning many patients who experienced mortality were predicted as survivors. The goal was to reduce false negatives. 
 
 | Metric | Threshold 0.50 | Threshold 0.30 |
 |---|:---:|:---:|
