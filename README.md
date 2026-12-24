@@ -31,6 +31,13 @@ The objective is to demonstrate how clinical data can be transformed into meanin
 3. How accurately can patient mortality outcomes be classified?
 4. How does the classification threshold influence patient risk identification?
 
+## Project Impact
+
+- **Healthcare Decision Support:** Demonstrated how clinical data can be transformed into meaningful insights for patient risk assessment.
+- **Statistical Insights:** Applied hypothesis testing to identify clinical variables significantly associated with mortality.
+- **Predictive Analytics:** Evaluated logistic regression performance and the impact of classification thresholds.
+- **Business Intelligence:** Consolidated clinical findings and patient outcomes into an accessible Power BI dashboard.
+
 ---
 
 ## 2. Power BI Skills Demonstrated
@@ -185,15 +192,6 @@ The classification threshold was lowered from 0.50 to 0.30 to evaluate its effec
 | Recall | 36.8% | 63.2% |
 
 Lowering the threshold increased recall, improving the model's ability to identify patients who experienced mortality. However, this also increased false-positive classifications.
-
----
-
-## 8. Project Impact
-
-- **Healthcare Decision Support:** Demonstrated how clinical data can be transformed into meaningful insights for patient risk assessment.
-- **Statistical Insights:** Applied hypothesis testing to identify clinical variables significantly associated with mortality.
-- **Predictive Analytics:** Evaluated logistic regression performance and the impact of classification thresholds.
-- **Business Intelligence:** Consolidated clinical findings and patient outcomes into an accessible Power BI dashboard.
 
 ---
 
