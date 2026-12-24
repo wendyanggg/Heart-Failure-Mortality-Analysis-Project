@@ -83,7 +83,7 @@ The objective is to demonstrate how clinical data can be transformed into meanin
 
 ## 5. Dataset Overview
 
-The dataset contains **299 patient records, 14 variables** related to heart failure, clinical measurements, and patient outcomes. 11 predictors were used to predict patient mortality. 
+The dataset contains **299 patient records, 14 variables** related to heart failure, clinical measurements, and patient outcomes. 11 predictors were used to predict patient mortality. 'Time' was excluded to avoid data leakage, record_number is a patient identifier, and DEATH_EVENT is the target variable. 
 
 **Research Source:** Chicco, D., & Jurman, G. (2020).
 
